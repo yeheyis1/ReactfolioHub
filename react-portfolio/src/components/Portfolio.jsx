@@ -3,30 +3,30 @@ import React from 'react';
 import Project from './Project';
 import './Portfolio.css';
 import weatherDashboardImage from '../assets/images/weather-dashboard.jpg';
-
-
+import NoteTaker from './NoteTaker';
 const projects = [
   {
     title: 'Weather Dashboard',
+description: 'Displays weather conditions and storm information.',
     image: weatherDashboardImage,  // Ensure this path matches where you saved your image
     appLink: 'https://your-weather-app-link.com',     // Replace with actual link
     repoLink: 'https://github.com/your-github/weather-dashboard', // Replace with actual link
   },
   {
     title: 'Note Taker App',
-    image: '../assets/images/note-taker.png',         // Ensure this path matches where you saved your image
+    description: 'Create and manage notes in one place.',
+    component: NoteTaker,         // Ensure this path matches where you saved your image
     appLink: 'https://your-note-taker-app-link.com',  // Replace with actual link
     repoLink: 'https://github.com/your-github/note-taker-app', // Replace with actual link
   },
 ];
 
 const Portfolio = () => (
-  <section className="portfolio-section">
-    <h2>Portfolio</h2>
+  <div className="projects">
     {projects.map((project, index) => (
       <Project key={index} {...project} />
     ))}
-  </section>
+  </div>
 );
 
 export default Portfolio;
