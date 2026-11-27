@@ -10,7 +10,8 @@ import Footer from './components/Footer';
 
 function App() {
   return (
-    <Router>
+    
+      <Router basename="/ReactfolioHub">
       <div className="App">
         <Header />
         <Routes>
